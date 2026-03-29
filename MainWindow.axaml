@@ -1,0 +1,109 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="port.MainWindow"
+		RequestedThemeVariant="Light"
+        Title="port">
+    <Grid ShowGridLines="False" ColumnDefinitions="*, 3*, 3*,*, 3*,3*,*" RowDefinitions="3*, 2*, *,2*, 4*,5* " >
+
+		<Border
+			Grid.Column="1"
+			Grid.Row="1"
+			Grid.ColumnSpan="2"
+			Grid.RowSpan="4"
+			Background="#A8E4A0">
+		</Border>
+
+		<Border
+			Name="GreenProgressBorder"
+			Grid.Column="4"
+			Grid.Row="1"
+			Grid.ColumnSpan="2"
+			Grid.RowSpan="4"
+			Background="WhiteSmoke">
+		</Border>
+		
+		<TextBox
+			Name="HostBox"
+			HorizontalAlignment="Stretch"
+			VerticalAlignment="Stretch"
+			Margin="20"
+			Grid.Column="1"
+			Grid.Row="1"
+			Grid.ColumnSpan="2"
+			Watermark="Порт"/>
+
+		<TextBox
+			Name="FromPortBox"
+			HorizontalAlignment="Stretch"
+			VerticalAlignment="Stretch"
+			Margin="20"
+			Grid.Column="1"
+			Grid.Row="2"
+			Grid.ColumnSpan="1"
+			Watermark="Диапозон портов (от)"/>
+
+		<TextBox
+			Name="ToPortBox"
+			HorizontalAlignment="Stretch"
+			VerticalAlignment="Stretch"
+			Margin="20"
+			Grid.Column="2"
+			Grid.Row="2"
+			Grid.ColumnSpan="1"
+			Watermark="Диапозон портов (до)"/>
+
+		<TextBox
+			Name="ThreadsBox"
+			HorizontalAlignment="Stretch"
+			VerticalAlignment="Stretch"
+			Margin="20"
+			Grid.Column="1"
+			Grid.Row="3"
+			Grid.ColumnSpan="2"
+			Watermark="Количество потоков"/>
+
+		<Button
+			Name="StartButton"
+			HorizontalAlignment="Stretch"
+			VerticalAlignment="Stretch"
+			Margin="20"
+			Grid.Column="1"
+			Grid.Row="4"
+			Grid.ColumnSpan="2"
+			Content="Старт"
+			HorizontalContentAlignment="Center"
+			VerticalContentAlignment="Center"
+			Click="Start_Click"/>
+		
+		<ListBox
+			Name="ResultList"
+			Grid.Column="4"
+			Grid.Row="1"
+			Grid.RowSpan="3"
+			Grid.ColumnSpan="2"/>
+
+		<ProgressBar
+			Name="Progress"
+			Grid.Column="4"
+			Grid.Row="4"
+			Grid.ColumnSpan="2"
+			ShowProgressText="True"/>
+
+		<TextBlock Name="StatusText"
+           Grid.Column="4"
+           Grid.Row="4"
+           Grid.ColumnSpan="2"
+           Text=""/>
+
+		<TextBlock Name="StatusTextScan"
+           Grid.Column="4"
+           Grid.Row="5"
+           Grid.ColumnSpan="2"
+           Text=""/>
+		</Grid>
+	
+	
+</Window>
